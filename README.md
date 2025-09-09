@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Kyan 🧐
+
+I'm a student at the University of Waterloo, majoring in Computer Science and possibly an accompanying math major.
+
+## About Me
+
+I am looking for work 🫡
 
 <!--
 **KyanLiu/KyanLiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
